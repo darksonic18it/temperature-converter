@@ -1,0 +1,55 @@
+body{
+  background-color: rgb(95, 166, 248);
+}
+#tempInput{
+  margin-top: 5px;
+  padding: 5px;
+  font-size: 1.2em;
+  text-align: center;
+}
+form{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 100px;
+  font-family: Arial, sans-serif;
+  width: 500px;
+  padding: 20px 10px;
+  border-radius: 10px;
+  min-height: 250px;
+  box-shadow: 0px 0px 10px 0px rgba(0,0,0,0.9);
+  margin-left: 500px;
+  background-image: url(https://i.pinimg.com/1200x/1b/92/b4/1b92b4e8617ee4faf113dfb0d71cc5a0.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.celsius{
+  margin-top: 5px;
+  padding: 5px;
+  font-size: 1.2em;
+}
+.fahrenheit{
+  margin-top: 5px;
+  padding: 5px;
+  font-size: 1.2em;
+}
+#btn{
+  margin-top: 10px;
+  padding: 5px;
+  font-size: 1.2em;
+  background-color: blueviolet;
+  border: none;
+  border-radius: 5px;
+  color: hsl(0, 0%, 95%);
+  cursor: pointer;
+}
+#btn:hover{
+  background-color: rgb(109, 33, 180);
+}
+#result{
+  margin-top: 10px;
+  padding: 5px;
+  font-size: 1.2em;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
